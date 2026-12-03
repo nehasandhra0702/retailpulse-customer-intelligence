@@ -130,5 +130,4 @@ High-risk customers exhibited approximately 4.66 times the observed inactivity r
 
 Integrated MSc Data Science  
 Amrita Vishwa Vidyapeetham
-
 GitHub: [nehasandhra0702](https://github.com/nehasandhra0702)
